@@ -1,0 +1,44 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "BC230DEV",
+            "request": "launch",            
+            "type": "al",              
+            "server": "https://localhost",                        
+            "serverInstance": "BC230DEV",            
+            /*"authentication": "Windows",
+            "windows": { 
+                "primaryTenantDomain": "WINNT"               
+            },*/
+            "authentication": "Windows",
+            "enableLongRunningSqlStatements": true,
+            "enableSqlInformationDebugger": true,
+            "validateServerCertificate": false,
+            "tenant": "default",
+            "environmentType": "Sandbox",
+            "startupObjectId": 81000,
+            "launchBrowser": false,
+            "startupCompany": "Fagkaup",
+            "schemaUpdateMode": "Synchronize",
+            "breakOnError": true,
+            /*"startupObjectType": "Page",*/
+            "debugServer": 8080                   
+
+        }/*,
+        {
+        "type":  "al",
+        "request":  "launch",
+        "name":  "Fagkaup-BC230TESTUSERPASS2-launch",  
+        "server":  "https://bctest.fagkaup.is",
+        "port":  7049,
+        "tenant":  "Default",
+        "serverInstance": "BC230TEST",  
+        "authentication":  "UserPassword",
+        "startupObjectId": 130401,
+        "startupObjectType": "Page",
+        "schemaUpdateMode":  "Synchronize",
+        "breakOnError": true
+        }*/
+    ]
+}
